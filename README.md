@@ -10,6 +10,6 @@ All'interno della cartella _documentazione gioco_ sono presenti i seguenti file:
 Si consiglia la lettura del documento _Manuale di gioco_ e poi del documento _relazione gioco_.
 
 Tutte le altre cartelle contengono le immagine realizzato con l'aiuto dell'IA. 
-La sottocartella _con cornice_ contiene le immagini prodotte dall'IA comprese di una cornice.
-I file con estensione _af_ riguarda il progetto creato con _affinity di canva_ per l'aggiunta delle cornici. 
+La sottocartella '_con cornice_' presente in tutte le cartelle contenente le immagini ha al suo interno le immagini prodotte dall'IA ma comprese anche di una cornice grafica.
+Il file con estensione _af_ riguarda il progetto creato con _affinity di canva_ per l'aggiunta delle cornici alle immagini. 
     
